@@ -5,5 +5,5 @@ Questo programma ha la funzione di creare una connessione tra un Server e un Cli
 ### **Descrizione**
 Il linguaggio di programmazione utilizzato è Java.
 Il progetto ha subito tre aggiunte:
-1. la richiesta di inserimento del nickname da parte del CLient;
-2. la possibilità di avere la lista dei Client connessi, attraverso un comando al Server;
+-1. la richiesta di inserimento del nickname da parte del CLient;
+-2. la possibilità di avere la lista dei Client connessi, attraverso un comando al Server;
