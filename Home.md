@@ -1,8 +1,8 @@
 ## **Wiki Progetto Java-Socket**
-**### Compito**
+### **Compito**
 Questo programma ha la funzione di creare una connessione tra un Server e un Client attraverso l'uso dei socket.
 
-**### Descrizione**
+### **Descrizione**
 Il linguaggio di programmazione utilizzato è Java.
 Il progetto ha subito tre aggiunte:
 1. la richiesta di inserimento del nickname da parte del CLient;
