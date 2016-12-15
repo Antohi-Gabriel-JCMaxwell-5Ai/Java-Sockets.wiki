@@ -12,6 +12,6 @@ Il lavoro ha avuto inizio con la creazione dei progetti "Java-Sockets-Client" e 
     - cd Documents\NetBeansProjects\Java-Sockets-Client\src
     - java client-Testo localhost 1234 <br>
 
-A questo punto iniziano le modifiche apportate al codice:
-1. aggiunta della richiesta di inserimento del nickname da parte del Client;
+A questo punto iniziano le modifiche apportate al codice:<br>
+1. aggiunta della richiesta di inserimento del nickname da parte del Client;<br>
 2. la possibilità di avere la lista dei Client connessi, attraverso l'inserimento del comando "ListaUtenti" sul Client inviato al Server;
