@@ -4,7 +4,12 @@ Questo programma ha la funzione di creare una connessione tra un Server e un Cli
 
 ### **Descrizione**
 Il linguaggio di programmazione utilizzato è Java attraverso l'uso del programma NetBeans.<br>
-Il lavoro ha avuto inizio con la creazione dei progetti "Java-Sockets-Client" e "Java-Sockets-Server" con le relative classi. Successivamente c'è stata l'aggiunta di una nuova destinazione nelle variabili di sistema collegata a NetBeans per poter eseguire la creazione dei "file.class" delle classi precedenti. Con questi nuovi file abbiamo dato il via alla connessione Client-Server attraverso i seguenti comandi inseriti sul prompt: 
+Il lavoro ha avuto inizio con la creazione dei progetti "Java-Sockets-Client" e "Java-Sockets-Server" con le rispettive classi:<br>
+- "ClientTesto.java" e' la classe che serve per connettersi ad un Server usando i socket ed inviare il testo ricevuto dalla linea di comando. Utilizza una "Thread" per l'ascolto dei messaggi provenienti dal Server.
+- "listener.java" e' una classe "runnable" che serve ad agire quando il Client riceve testo dal Server, e lo scrive su terminale. Nel caso in cui riceva "Bye." chiude il socket e termina il Client.
+- "ServerTestoMultiThreaded.java" gestisce il Server che attende richieste di connessioni da Clients e li gestisce in modo contemporaneo generando un socket "worker" per ogni connessione.
+- "SocketWorker.java" ha il compito di gestire la connessione al socket da parte di un Client. Elabora il testo ricevuto che in questo caso viene semplicemente mandato indietro con l'aggiunta di un'indicazione (testo che viene dal Server).<br>
+Successivamente c'è stato un supplemento di destinazione nelle variabili di sistema collegata a NetBeans per poter eseguire la creazione dei "nomeFile.class" delle classi precedentemente descritte. Con questi nuovi file abbiamo dato il via alla connessione Client-Server attraverso i seguenti comandi inseriti sul prompt: 
 * per il Server<br>
     - cd Documents\NetBeansProjects\Java-Sockets-Server\src
     - java ServerTestoMultiThreaded 1234
@@ -13,5 +18,13 @@ Il lavoro ha avuto inizio con la creazione dei progetti "Java-Sockets-Client" e 
     - java client-Testo localhost 1234 <br>
 
 A questo punto iniziano le modifiche apportate al codice:<br>
-1. aggiunta della richiesta di inserimento del nickname da parte del Client;<br>
+1. aggiunta della richiesta di inserimento del nickname da parte del Client attraverso il codice seguente<br>
+   String nickname = null;
+        try{
+            System.out.println("Inserisci il nickname");
+            nickname = (new BufferedReader(new InputStreamReader(System.in))).readLine();
+        } catch(IOException e) { 
+            System.out.println("I/O Error");
+            System.exit(-1); 
+        }
 2. la possibilità di avere la lista dei Client connessi, attraverso l'inserimento del comando "ListaUtenti" sul Client inviato al Server;
