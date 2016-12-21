@@ -38,7 +38,6 @@ A questo punto iniziano le modifiche apportate al codice:<br>
                      if(line.equals("ListaUtenti")){<br>
                          for(int i = 0; i < ServerTestoMultiThreaded.nicks.size(); i++){<br>
                              System.out.println((String) ServerTestoMultiThreaded.nicks.get(i));<br>
-                            
                          }<br>
                      }<br>
                      else{   <br>
