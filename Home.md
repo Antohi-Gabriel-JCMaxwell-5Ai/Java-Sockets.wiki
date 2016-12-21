@@ -19,12 +19,12 @@ Successivamente c'è stato un supplemento di destinazione nelle variabili di sis
 
 A questo punto iniziano le modifiche apportate al codice:<br>
 1. aggiunta della richiesta di inserimento del nickname da parte del Client attraverso il codice seguente<br>
-   String nickname = null;
-        try{
-            System.out.println("Inserisci il nickname");
-            nickname = (new BufferedReader(new InputStreamReader(System.in))).readLine();
-        } catch(IOException e) { 
-            System.out.println("I/O Error");
-            System.exit(-1); 
-        }
+   String nickname = null;<br>
+        try{<br>
+            System.out.println("Inserisci il nickname");<br>
+            nickname = (new BufferedReader(new InputStreamReader(System.in))).readLine();<br>
+        } catch(IOException e) { <br>
+            System.out.println("I/O Error");<br>
+            System.exit(-1); <br>
+        }<br>
 2. la possibilità di avere la lista dei Client connessi, attraverso l'inserimento del comando "ListaUtenti" sul Client inviato al Server;
