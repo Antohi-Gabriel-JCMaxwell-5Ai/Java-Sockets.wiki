@@ -19,7 +19,7 @@ Successivamente c'è stato un supplemento di destinazione nelle variabili di sis
 
 A questo punto iniziano le modifiche apportate al codice:<br>
 1. aggiunta della richiesta di inserimento del nickname da parte del Client attraverso il codice seguente inserito nella 
-'''Java
+```Java
 classe "ClientTesto.java"<br>
    String nickname = null;<br>
         try{<br>
@@ -52,4 +52,4 @@ classe "ClientTesto.java"<br>
                      System.out.println("lettura da socket fallito");<br>
                      System.exit(-1);<br>
                  }<br>
-'''
+```
