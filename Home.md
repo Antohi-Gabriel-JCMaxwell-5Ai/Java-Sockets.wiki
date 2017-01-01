@@ -54,5 +54,4 @@ classe "ClientTesto.java" {
                      System.out.println("lettura da socket fallito");
                      System.exit(-1);
                  }
-}
 ```
