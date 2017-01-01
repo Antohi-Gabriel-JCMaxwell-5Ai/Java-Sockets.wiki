@@ -18,38 +18,41 @@ Successivamente c'è stato un supplemento di destinazione nelle variabili di sis
     - java client-Testo localhost 1234 <br>
 
 A questo punto iniziano le modifiche apportate al codice:<br>
-1. aggiunta della richiesta di inserimento del nickname da parte del Client attraverso il codice seguente inserito nella 
+
 ```Java
-classe "ClientTesto.java"<br>
-   String nickname = null;<br>
-        try{<br>
-            System.out.println("Inserisci il nickname");<br>
-            nickname = (new BufferedReader(new InputStreamReader(System.in))).readLine();<br>
-        } catch(IOException e) { <br>
-            System.out.println("I/O Error");<br>
-            System.exit(-1); <br>
-        }<br>
-2. la possibilità di avere la lista dei Client connessi, attraverso l'inserimento del comando "ListaUtenti" sul Client inviato al Server e con il codice qui riportato inserito nella classe "socketWorker.java" nel programma del Socket<br>
-             &#09; String line = "";
-             int clientPort = client.getPort(); //il "nome" del mittente (client)<br>
-             nickname = in.readLine();<br>
-             ServerTestoMultiThreaded.nicks.add(nickname);<br>
-             while(line != null){<br>
-                 try{<br>
-                     line = in.readLine();<br>
-                     if(line.equals("ListaUtenti")){<br>
-                         for(int i = 0; i < ServerTestoMultiThreaded.nicks.size(); i++){<br>
-                             System.out.println((String) ServerTestoMultiThreaded.nicks.get(i));<br>
-                         }<br>
-                     }<br>
-                     else{   <br>
-                         //Manda lo stesso messaggio appena ricevuto con in aggiunta il "nome" del client<br>
-                         out.println(nickname + ">> " + line);<br>
-                         //scrivi messaggio ricevuto su terminale<br>
-                         System.out.println(nickname + ">> " + line);<br>
-                     }<br>
-                 } catch (IOException e) {<br>
-                     System.out.println("lettura da socket fallito");<br>
-                     System.exit(-1);<br>
-                 }<br>
+//1. aggiunta della richiesta di inserimento del nickname da parte del Client attraverso il codice seguente inserito nella 
+classe "ClientTesto.java" {
+   String nickname = null;
+        try{
+            System.out.println("Inserisci il nickname");
+            nickname = (new BufferedReader(new InputStreamReader(System.in))).readLine();
+        } catch(IOException e) {
+            System.out.println("I/O Error");
+            System.exit(-1);
+        }
+//2. la possibilità di avere la lista dei Client connessi, attraverso l'inserimento del comando "ListaUtenti" sul Client inviato al Server e con il codice qui riportato inserito nella classe "socketWorker.java" nel programma del Socket
+
+             String line = "";
+             int clientPort = client.getPort(); //il "nome" del mittente (client)
+             nickname = in.readLine();
+             ServerTestoMultiThreaded.nicks.add(nickname);
+             while(line != null){
+                 try{
+                     line = in.readLine();
+                     if(line.equals("ListaUtenti")){
+                         for(int i = 0; i < ServerTestoMultiThreaded.nicks.size(); i++){
+                             System.out.println((String) ServerTestoMultiThreaded.nicks.get(i));
+                         }
+                     }
+                     else{   
+                         //Manda lo stesso messaggio appena ricevuto con in aggiunta il "nome" del client
+                         out.println(nickname + ">> " + line);
+                         //scrivi messaggio ricevuto su terminale
+                         System.out.println(nickname + ">> " + line);
+                     }
+                 } catch (IOException e) {
+                     System.out.println("lettura da socket fallito");
+                     System.exit(-1);
+                 }
+}
 ```
