@@ -28,7 +28,7 @@ A questo punto iniziano le modifiche apportate al codice:<br>
             System.exit(-1); <br>
         }<br>
 2. la possibilità di avere la lista dei Client connessi, attraverso l'inserimento del comando "ListaUtenti" sul Client inviato al Server e con il codice qui riportato inserito nella classe "socketWorker.java" nel programma del Socket<br>
-             String line = "";
+             &#09; String line = "";
              int clientPort = client.getPort(); //il "nome" del mittente (client)<br>
              nickname = in.readLine();<br>
              ServerTestoMultiThreaded.nicks.add(nickname);<br>
