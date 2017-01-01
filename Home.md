@@ -21,7 +21,7 @@ A questo punto iniziano le modifiche apportate al codice:<br>
 
 ```Java
 //1. aggiunta della richiesta di inserimento del nickname da parte del Client attraverso il codice seguente inserito nella 
-classe "ClientTesto.java" {
+//classe "ClientTesto.java"
    String nickname = null;
         try{
             System.out.println("Inserisci il nickname");
