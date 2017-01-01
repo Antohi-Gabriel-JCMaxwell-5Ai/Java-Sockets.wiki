@@ -18,7 +18,9 @@ Successivamente c'è stato un supplemento di destinazione nelle variabili di sis
     - java client-Testo localhost 1234 <br>
 
 A questo punto iniziano le modifiche apportate al codice:<br>
-1. aggiunta della richiesta di inserimento del nickname da parte del Client attraverso il codice seguente inserito nella classe "ClientTesto.java"<br>
+1. aggiunta della richiesta di inserimento del nickname da parte del Client attraverso il codice seguente inserito nella 
+'''Java
+classe "ClientTesto.java"<br>
    String nickname = null;<br>
         try{<br>
             System.out.println("Inserisci il nickname");<br>
@@ -50,3 +52,4 @@ A questo punto iniziano le modifiche apportate al codice:<br>
                      System.out.println("lettura da socket fallito");<br>
                      System.exit(-1);<br>
                  }<br>
+'''
