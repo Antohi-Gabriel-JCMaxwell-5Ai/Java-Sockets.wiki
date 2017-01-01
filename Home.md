@@ -17,7 +17,7 @@ Successivamente si deve modificare la variabile di sistema PATH che è la variab
 - nelle variabili di sistema selezionare la variabile PATH e infine 'Modifica'.<br>
 Qui ci si ritrova nella finestra Modifica variabile di sistema dove si deve specificare il valore della variabile di ambiente PATH.<br>
 Finito questo processo si trasformano i file ".java" in file ".class" eseguibile dal prompt con il comando javac <nome_classe.java>.<br>
-Con questi nuovi file si da il via alla connessione Client-Server attraverso i seguenti comandi inseriti sul prompt: 
+Con questi nuovi file si dà il via alla connessione Client-Server attraverso i seguenti comandi inseriti sul prompt: 
 * per il Server<br>
     - cd Documents\NetBeansProjects\Java-Sockets-Server\src
     - java ServerTestoMultiThreaded 1234
