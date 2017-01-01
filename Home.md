@@ -31,7 +31,8 @@ A questo punto iniziano le modifiche apportate al codice:<br>
             System.out.println("I/O Error");
             System.exit(-1);
         }
-//2. la possibilità di avere la lista dei Client connessi, attraverso l'inserimento del comando "ListaUtenti" sul Client //inviato al Server e con il codice qui riportato inserito nella classe "socketWorker.java" nel programma del Socket
+//2. la possibilità di avere la lista dei Client connessi, attraverso l'inserimento del comando "ListaUtenti" sul Client
+//inviato al Server e con il codice qui riportato inserito nella classe "socketWorker.java" nel programma del Socket
 
              String line = "";
              int clientPort = client.getPort(); //il "nome" del mittente (client)
