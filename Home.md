@@ -8,14 +8,14 @@ Il lavoro ha avuto inizio con la creazione dei progetti "Java-Sockets-Client" e 
 - "ClientTesto.java" e' la classe che serve per connettersi ad un Server usando i socket ed inviare il testo ricevuto dalla linea di comando. Utilizza una "Thread" per l'ascolto dei messaggi provenienti dal Server.
 - "listener.java" e' una classe "runnable" che serve ad agire quando il Client riceve testo dal Server, e lo scrive su terminale. Nel caso in cui riceva "Bye." chiude il socket e termina il Client.
 - "ServerTestoMultiThreaded.java" gestisce il Server che attende richieste di connessioni da Clients e li gestisce in modo contemporaneo generando un socket "worker" per ogni connessione.
-- "SocketWorker.java" ha il compito di gestire la connessione al socket da parte di un Client. Elabora il testo ricevuto che in questo caso viene semplicemente mandato indietro con l'aggiunta di un'indicazione (testo che viene dal Server).<br>
+- "SocketWorker.java" ha il compito di gestire la connessione al socket da parte di un Client. Elabora il testo ricevuto che in questo caso viene semplicemente mandato indietro con l'aggiunta di un'indicazione (testo che viene dal Server).<br><br>
 Successivamente si deve modificare la variabile di sistema PATH che è la variabile utilizzata dal Sistema Operativo per individuare gli eseguibili richiesti dalla riga di comando o dalla finestra del terminale. Per attuare questa modifica si devono seguire i seguenti passaggi:
 - Pannello di controllo di Windows (su Mac OS X non è necessaria questa modifica)
 - Sistema
 - Impostazioni di sistema avanzate
 - Variabili d'ambiente (situata nella tab 'Avanzate')
 - nelle variabili di sistema selezionare la variabile PATH e infine 'Modifica'.<br>
-Qui ci si ritrova nella finestra Modifica variabile di sistema dove si deve specificare il valore della variabile di ambiente PATH.<br>
+Qui ci si ritrova nella finestra Modifica variabile di sistema dove si deve specificare il valore della variabile di ambiente PATH.<br><br>
 Finito questo processo si trasformano i file ".java" in file ".class" eseguibile dal prompt con il comando javac <nome_classe.java>.<br>
 Con questi nuovi file si dà il via alla connessione Client-Server attraverso i seguenti comandi inseriti sul prompt: 
 * per il Server<br>
@@ -23,7 +23,7 @@ Con questi nuovi file si dà il via alla connessione Client-Server attraverso i 
     - java ServerTestoMultiThreaded 1234
 * per il Client<br>
     - cd Documents\NetBeansProjects\Java-Sockets-Client\src
-    - java client-Testo localhost 1234 <br>
+    - java client-Testo localhost 1234 <br><br>
 
 A questo punto iniziano le modifiche apportate al codice:<br>
 
